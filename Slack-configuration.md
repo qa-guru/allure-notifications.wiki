@@ -11,7 +11,7 @@ Configuration template for Slack notifications:
 }
 ``` 
 * "token" - Bot user OAuth token
-* "chat" - Chat name
+* "chat" - An ID or channel name that represents a channel, private group, or IM channel to send the message to.
 * "replyTo" - Leave the field blank
 
 Next, let's look at how to get this data
