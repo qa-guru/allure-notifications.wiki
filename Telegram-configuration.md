@@ -65,7 +65,7 @@ java  \
 "-Dlang=en" \
 "-Denable.chart=true" \
 "-Dallure.report.folder=./allure-report/" \
--jar allure-notifications-2.2.1.jar
+-jar allure-notifications-4.11.1.jar
 ```
 
 # 4. Telegram bot notification example
