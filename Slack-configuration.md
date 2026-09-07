@@ -1,5 +1,7 @@
 # 1. Slack notification configuration
 
+Current Allure 2 jar: [4.11.1](https://github.com/qa-guru/allure-notifications/releases/tag/4.11.1). Run `java -DconfigFile=notifications/config.json -jar allure-notifications-4.11.1.jar`. The `-Dproject.name=…` snippet below is the old 2.x CLI.
+
 To receive Slack notifications, you need to fill in the part of the configuration file referring to Slack
 
 Configuration template for Slack notifications:
